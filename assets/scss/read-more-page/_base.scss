@@ -1,0 +1,18 @@
+// Base / Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-stack;
+  line-height: 1.6;
+  color: $color-text;
+  background-color: $color-bg;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 $space-xl;
+}

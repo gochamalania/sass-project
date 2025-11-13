@@ -1,0 +1,169 @@
+// _article.scss
+.main {
+  padding: 40px 0;
+}
+
+.content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 48px;
+}
+
+.article {
+  max-width: none;
+}
+
+.hero-image {
+  margin-bottom: 24px;
+  border-radius: $radius-lg;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+  }
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: $color-muted;
+}
+
+.category {
+  background: $color-primary;
+  color: $color-bg;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-weight: 500;
+}
+
+.article-title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $color-heading;
+  margin-bottom: 32px;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid $color-muted;
+}
+
+.author-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-details {
+  flex: 1;
+}
+
+.author-name {
+  display: block;
+  font-weight: 600;
+  color: $color-heading;
+}
+
+.author-title {
+  font-size: 14px;
+  color: $color-muted;
+}
+
+.article-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #EFF6FF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: $radius-md;
+  color: $color-primary;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transition 0.2;
+
+  &:hover {
+    background: #DBEAFE;
+  }
+}
+
+.action-copy {
+    background-color: #F9FAFB;
+    border: none;
+    border-radius: $radius-md;
+    cursor: pointer;
+}
+
+/* Article Content */
+.article-content {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+
+  p { margin-bottom: 24px; }
+
+  h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 48px 0 24px 0;
+    line-height: 1.3;
+  }
+
+  h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 32px 0 16px 0;
+    line-height: 1.4;
+  }
+
+  ul {
+    margin: 24px 0;
+    padding-left: 24px;
+
+    li { margin-bottom: 8px; }
+  }
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid $color-muted;
+}
+
+.tag-label {
+  font-weight: 600;
+  color: $color-muted;
+}
+
+.tag {
+  background: $color-muted;
+  color: $color-bg;
+  padding: 6px 12px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background-color 0.2s;
+
+  &:hover { background: $color-bg; }
+}

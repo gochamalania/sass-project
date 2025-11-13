@@ -1,0 +1,166 @@
+// _comments.scss
+.comments-section {
+  padding-top: 48px;
+
+  .comment-form{
+    background-color: #F9FAFB;
+    padding-bottom: 20px;
+  }
+}
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+
+  h3 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+}
+
+.add-comment-btn {
+  background: $color-primary;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: $radius-md;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.comment-form {
+  display: flex;
+  margin-bottom: 32px;
+}
+
+.comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.comment-input-wrapper { flex: 1; }
+
+.comment-input {
+  min-height: 100px;
+  width: 98%;
+  padding: 12px;
+  border: none;
+  border-radius: $radius-md;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+
+  &:focus { border-color: $color-primary; }
+}
+
+.comment-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.comment-formatting {
+  display: flex;
+  gap: 8px;
+}
+
+.format-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+  
+}
+
+.post-comment-btn {
+  background: $color-primary;
+  color: $color-bg;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.comments-list { margin-bottom: 32px; }
+
+.comment {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+
+  &:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+.comment-content { flex: 1; }
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.comment-author {
+  font-weight: 600;
+  color: $color-heading;
+}
+
+.comment-time {
+  font-size: 14px;
+  color: $color-muted;
+}
+
+.comment-text {
+  color: $color-muted;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.comment-actions-bar {
+  display: flex;
+  gap: 16px;
+}
+
+.comment-action {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: $color-muted;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s;
+
+  &:hover { color: $color-muted; }
+}
+
+.load-more { text-align: center; }
+
+.load-more-btn {
+  border: none;
+  background: none;
+  color: $color-primary;
+  padding: 12px 24px;
+  border-radius: $radius-md;
+  cursor: pointer;
+  font-weight: 500;
+
+}

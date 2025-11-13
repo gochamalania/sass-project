@@ -1,0 +1,49 @@
+// Responsive
+@include respond($bp-1024) {
+  .container { padding: 0 20px; }
+  .main .content-grid { gap: 32px; }
+  .sidebar { width: 280px; }
+  .header .search-input { width: 240px; }
+  .featured-article .article-title { font-size: 28px; }
+  .recent-articles .articles-grid { gap: 20px; }
+  .footer .footer-content { gap: 32px; }
+}
+
+@include respond($bp-768) {
+  .container { max-width: 768px; padding: 0 16px; }
+  .header .container { height: 64px; }
+  .header .nav-menu { display: none; }
+  .header .search-input { width: 200px; }
+  .main .content-grid { grid-template-columns: 1fr; gap: 32px; }
+  .sidebar { width: 100%; order: -1; }
+  .recent-articles .articles-grid { grid-template-columns: 1fr; }
+  .featured-article .article-title { font-size: 24px; }
+  .featured-article .article-content { padding: 24px; }
+  .sidebar .author-profile { padding: 24px; }
+  .footer .footer-content { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+  .footer .footer-links { justify-content: center; gap: 32px; }
+}
+
+@include respond($bp-450) {
+  .container { padding: 0 12px; }
+  .header .container { flex-wrap: wrap; height: auto; padding: 12px; }
+  .header .header-actions { width: 100%; margin-top: 12px; justify-content: space-between; }
+  .header .search-input { width: 180px; height: 36px; }
+  .header .subscribe-btn { height: 36px; padding: 0 16px; }
+  .main { padding: 24px 0; }
+  .main .content-grid { gap: 24px; }
+  .featured-article { margin-bottom: 32px; }
+  .featured-article .article-image { height: 200px; }
+  .featured-article .article-content { padding: 20px; }
+  .featured-article .article-title { font-size: 20px; }
+  .featured-article .article-excerpt { font-size: 14px; }
+  .recent-articles .article-card .card-content { padding: 16px; }
+  .recent-articles .article-card .card-title { font-size: 16px; }
+  .sidebar .author-profile { padding: 20px; }
+  .sidebar .categories-widget, .sidebar .popular-posts { padding: 20px; }
+  .sidebar .newsletter-signup { padding: 24px 20px; }
+  .footer .footer-content { padding: 32px 0; }
+  .footer .footer-links { flex-direction: column; gap: 24px; align-items: center; }
+  .pagination { flex-wrap: wrap; gap: 4px; }
+  .pagination .pagination-btn { width: 36px; height: 36px; }
+}

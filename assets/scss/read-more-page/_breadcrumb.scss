@@ -1,0 +1,18 @@
+// _breadcrumb.scss
+.breadcrumb {
+  padding: 12px 0;
+
+  a {
+    color: $color-muted;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .breadcrumb-separator {
+    margin: 0 8px;
+  }
+
+  .breadcrumb-current {
+    font-size: 14px;
+  }
+}

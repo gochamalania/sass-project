@@ -1,0 +1,22 @@
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin card {
+  background: $color-card-bg;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-sm;
+}
+
+@mixin chip {
+  background: $color-chip-muted;
+  border-radius: $radius-md;
+}
+
+@mixin respond($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}

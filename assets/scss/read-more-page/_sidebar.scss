@@ -1,0 +1,142 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.author-card {
+    background: #fff;
+    padding: 24px;
+    border-radius: $radius-lg;
+    text-align: center;
+}
+
+.author-card-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 16px;
+}
+
+.author-card-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: $color-heading;
+  margin-bottom: 4px;
+}
+
+.author-card-title {
+  margin-bottom: 16px;
+}
+
+.author-card-bio {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.author-social {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-link {
+  width: 36px;
+  height: 36px;
+  background: $color-bg;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: $color-heading;
+  margin-bottom: 16px;
+}
+
+.related-articles {
+  padding: 24px;
+  border-radius: $radius-lg;
+  background-color: #fff;
+}
+
+.related-article {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+
+  &:last-child { margin-bottom: 0; }
+}
+
+.related-article-image {
+  width: 80px;
+  height: 60px;
+  border-radius: $radius-md;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.related-article-content { flex: 1; }
+
+.related-article-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-heading;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.related-article-date {
+  font-size: 12px;
+}
+
+.newsletter-signup {
+  background: $color-primary;
+  padding: 24px;
+  border-radius: $radius-lg;
+  color: $color-bg;
+  text-align: center;
+}
+
+.newsletter-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.newsletter-description {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.newsletter-input {
+  padding: 12px;
+  border: none;
+  border-radius: $radius-md;
+  font-size: 14px;
+  outline: none;
+}
+
+.newsletter-btn {
+  background: $color-bg;
+  color: $color-primary;
+  border: none;
+  padding: 12px;
+  border-radius: $radius-md;
+  font-weight: 600;
+  cursor: pointer;
+}
